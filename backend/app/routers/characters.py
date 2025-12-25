@@ -12,7 +12,7 @@ async def create_character(character: CharacterCreate):
 
 @router.get("")
 async def read_character(character_name: str):
-    return read_entity("character", character_name)
+    return read_entity("characters", character_name)
 
 @router.patch("")
 async def update_character(character_name: str):

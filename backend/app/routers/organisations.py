@@ -11,7 +11,7 @@ async def create_organisation(organisation: OrganisationCreate):
 
 @router.get("")
 async def read_organisation(organisation_name: str):
-    return read_entity("organisation", organisation_name)
+    return read_entity("organisations", organisation_name)
 
 @router.patch("")
 async def update_organisation(organisation_name: str):
